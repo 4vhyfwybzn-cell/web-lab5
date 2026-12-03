@@ -1,0 +1,93 @@
+/* Зовнішні стилі (External CSS) */
+* {
+  box-sizing: border-box; /* Явне керування блоковою моделлю */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Селектор ID */
+#resume-container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Селектор тегу */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eaeaea;
+  padding-bottom: 20px;
+}
+
+/* Селектор класу */
+.profile-title {
+  color: #2c3e50;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.profile-subtitle {
+  color: #7f8c8d;
+  font-size: 1.2rem;
+}
+
+/* Селектор атрибута */
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Макет на основі Flexbox */
+.skills-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.skill-card {
+  flex: 1 1 calc(33.333% - 15px);
+  background: #eef2f3;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #dcdde1;
+  transition: transform 0.3s ease;
+}
+
+/* Псевдокласи: hover та active */
+.skill-card:hover {
+  transform: translateY(-5px);
+  background-color: #dfe4ea;
+  cursor: pointer;
+}
+
+.skill-card:active {
+  transform: translateY(0);
+}
+
+/* Медіазапит для вузьких екранів */
+@media (max-width: 768px) {
+  #resume-container {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .skill-card {
+    flex: 1 1 100%; /* На вузьких екранах картки стають на всю ширину */
+  }
+}
